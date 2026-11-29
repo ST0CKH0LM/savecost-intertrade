@@ -8,7 +8,7 @@ import { lineId, lineUrl } from "@/lib/social";
 
 export const metadata: Metadata = {
   title: "ติดต่อเรา | Savecost Intertrade",
-  description: "ติดต่อ Savecost Intertrade โทร 081-889-7068 แอดไลน์ หรืออีเมลถึงฝ่ายขายประจำภาคตะวันออกและภาคกลาง สอบถามสินค้า ขอใบเสนอราคา หรือนัดสำรวจหน้างาน",
+  description: "ติดต่อ Savecost Intertrade โทร 087-889-7068 แอดไลน์ หรืออีเมลถึงฝ่ายขายประจำภาคตะวันออกและภาคกลาง สอบถามสินค้า ขอใบเสนอราคา หรือนัดสำรวจหน้างาน",
 };
 
 const mapsUrl = "https://maps.app.goo.gl/e3hDofp4pB13HNBJA";
@@ -77,8 +77,8 @@ export default function ContactPage() {
               146/4 ถนนประชาทร แขวงลาดกระบัง เขตลาดกระบัง กรุงเทพฯ 10520
             </InfoRow>
             <InfoRow icon={<Phone size={18} />} label="โทรศัพท์">
-              <a className="hover:text-[#005ea3]" href="tel:0818897068">
-                081-889-7068
+              <a className="hover:text-[#005ea3]" href="tel:0878897068">
+                087-889-7068
               </a>
             </InfoRow>
           </dl>

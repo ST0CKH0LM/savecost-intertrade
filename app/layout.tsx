@@ -43,7 +43,7 @@ const businessJsonLd = {
   image: ogImage,
   logo: `${siteUrl}images/savecost-icon.png`,
   foundingDate: "2015-02-09",
-  telephone: "+66818897068",
+  telephone: "+66878897068",
   email: "savecost.info@gmail.com",
   address: {
     "@type": "PostalAddress",

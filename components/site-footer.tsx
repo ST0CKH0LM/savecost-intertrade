@@ -6,7 +6,7 @@ import { facebookUrl, lineId, lineUrl } from "@/lib/social";
 import { publicPath } from "@/lib/site-paths";
 
 const phones = [
-  { label: "สำนักงาน", number: "081-889-7068", tel: "0818897068" },
+  { label: "สำนักงาน", number: "087-889-7068", tel: "0878897068" },
 ];
 
 const emailGroups = [
