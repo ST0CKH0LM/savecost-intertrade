@@ -6,13 +6,13 @@ import { facebookUrl, lineId, lineUrl } from "@/lib/social";
 import { publicPath } from "@/lib/site-paths";
 
 const phones = [
-  { label: "สำนักงาน", number: "087-889-7068", tel: "0878897068" },
+  { label: "สำนักงาน", number: "081-889-7068", tel: "0818897068" },
 ];
 
 const emailGroups = [
   { label: "ออฟฟิศ", emails: ["savecost.info@gmail.com", "savecost.sup@gmail.com"] },
-  { label: "คุณมิว · ฝ่ายขายภาคตะวันออก", emails: ["savecost.sales01@gmail.com"] },
-  { label: "คุณมุก · ฝ่ายขายภาคกลาง", emails: ["savecost.sales02@gmail.com"] },
+  { label: "ฝ่ายขายภาคตะวันออก", emails: ["savecost.sales01@gmail.com"] },
+  { label: "ฝ่ายขายภาคกลาง", emails: ["savecost.sales02@gmail.com"] },
 ];
 
 function ColumnTitle({ children }: { children: React.ReactNode }) {

@@ -129,7 +129,7 @@ export function QuoteForm() {
                 <a className="font-bold underline" href={lineUrl} rel="noopener noreferrer" target="_blank">
                   {lineId}
                 </a>{" "}
-                / โทร <a className="whitespace-nowrap font-bold underline" href="tel:0878897068">087-889-7068</a>
+                / โทร <a className="whitespace-nowrap font-bold underline" href="tel:0818897068">081-889-7068</a>
               </p>
             </div>
           )}
