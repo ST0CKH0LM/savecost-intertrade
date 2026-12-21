@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, CheckCircle, ChevronDown, Clock, Download, ShieldCheck, Truck } from "lucide-react";
+import { ArrowRight, CheckCircle, Clock, Download, ShieldCheck, Truck } from "lucide-react";
 import { PortfolioGallery } from "@/components/portfolio-gallery";
 import { catalogProducts } from "@/lib/catalog";
 import { clients } from "@/lib/clients";
@@ -33,7 +33,6 @@ const reasons = [
 const highlightedProducts = catalogProducts.slice(0, 6);
 
 /** Clients shown before the "show all" toggle. */
-const visibleClients = 24;
 
 export default function HomePage() {
   return (
@@ -140,22 +139,10 @@ export default function HomePage() {
             <p className="mt-4 max-w-2xl text-slate-600">โรงงานและองค์กรกว่า {Math.floor(clients.length / 10) * 10} แห่งที่เลือกใช้สินค้าและบริการของ SaveCost Intertrade</p>
           </div>
           <ul className="flex flex-wrap gap-2">
-            {clients.slice(0, visibleClients).map((name) => (
+            {clients.map((name) => (
               <ClientChip key={name} name={name} />
             ))}
           </ul>
-          <details className="group mt-2">
-            <summary className="inline-flex cursor-pointer list-none items-center gap-2 rounded-full px-4 py-2 text-sm font-bold text-[#005ea3] hover:bg-blue-50 [&::-webkit-details-marker]:hidden">
-              <span className="group-open:hidden">ดูรายชื่อทั้งหมด ({clients.length})</span>
-              <span className="hidden group-open:inline">ย่อรายชื่อ</span>
-              <ChevronDown className="transition-transform group-open:rotate-180" size={16} />
-            </summary>
-            <ul className="mt-2 flex flex-wrap gap-2">
-              {clients.slice(visibleClients).map((name) => (
-                <ClientChip key={name} name={name} />
-              ))}
-            </ul>
-          </details>
         </div>
       </section>
 
